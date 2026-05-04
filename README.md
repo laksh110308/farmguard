@@ -96,6 +96,7 @@ npm run dev
 ---
 
 ## 📸 Screenshots
+<img width="1363" height="685" alt="image" src="https://github.com/user-attachments/assets/ad3d1c88-4f19-4627-8fb4-5692a695719a" />
 
 <img width="1350" height="683" alt="image" src="https://github.com/user-attachments/assets/0d8d5cb8-32d0-4e03-a538-d1fcd0158553" />
 <img width="1366" height="681" alt="image" src="https://github.com/user-attachments/assets/b2e5a2c0-706d-4282-9eb5-d98c4c98bd58" />
